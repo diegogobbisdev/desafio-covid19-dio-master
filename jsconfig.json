@@ -1,0 +1,34 @@
+{
+  "compilerOptions": {
+    "target": "esnext",
+    "baseUrl": "src",
+    "ignoreDeprecations": "6.0",
+    "jsx": "react-jsx",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "paths": {
+      "components/*": ["./components/*"],
+      "containers/*": ["./containers/*"],
+      "assets/*": ["./assets/*"],
+      "resources/*": ["./resources/*"],
+      "commons/*": ["./commons/*"],
+      "api/*": ["./api/*"],
+      "utils/*": ["./commons/utils/*"],
+      "constants/*": ["./commons/constants/*"],
+      "styles/*": ["./commons/styles/*"],
+      "theme/*": ["./commons/theme/*"]
+    }
+  },
+  "exclude": [
+    "node_modules",
+    "build"
+  ],
+  "include": [
+    "src"
+  ]
+}
